@@ -9,9 +9,10 @@ void loop() {
   int sensorValue = analogRead(rainPin); // อ่านค่าจากเซนเซอร์
   int rainPercent = sensorValue * 100 / 4095; // แปลงเป็นเปอร์เซ็นต์ 0-100
 
+  Serial.print("RawValue: ");
+  Serial.println(______);
   Serial.print("Rain: ");
-  Serial.println(rainPercent);
-  Serial.print("Raw: ");
-  Serial.println(sensorValue);
+  Serial.println(______);
+  
   delay(3000); // รอ 3 วินาทีก่อนอ่านอีกครั้ง
 }
